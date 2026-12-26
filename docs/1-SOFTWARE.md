@@ -6,7 +6,7 @@ At the end of this page the model answers on your two MI50s. You do not flash an
 
 - Building in an empty Ubuntu 24.04 with only the scripts of this repository: works. The compiled GPU code is byte for byte the same as in the engine we use every day.
 - Starting that build on our cards in mode `safe`: works. One start on 23 December, 109.7 t/s for short and 117.8 t/s for long answers. All 28 text answers in our check were the same as from our daily version.
-- **`safe` on unmodified cards: never tested.** That start ran on our modified machine, with the new VBIOS and our own kernel, only without direct access between the cards. We expect it to work with the original VBIOS and a stock kernel, because `safe` sends everything through system RAM. **If you try it there, please tell us how it went,** also if it failed: https://github.com/mi50-lab/mi50-lab
+- **`safe` on unmodified cards: never tested.** That start ran on our modified machine, with the new VBIOS and our own kernel, only without direct access between the cards. We expect it to work with the original VBIOS and a stock kernel, because `safe` sends everything through system RAM. **If you try it there, please tell us how it went,** also if it failed: https://github.com/mi50-lab/flash-next-mi50
 
 Words used here: the *host* is the machine with the cards. `t/s` means tokens per second. *Reading* is processing your prompt, *writing* is generating the answer.
 
@@ -53,7 +53,7 @@ Install a few tools and get this repository:
 ```
 sudo apt update
 sudo apt install pciutils git ca-certificates python3 procps util-linux initramfs-tools
-git clone https://github.com/mi50-lab/mi50-lab mi50-lab
+git clone https://github.com/mi50-lab/flash-next-mi50 mi50-lab
 cd mi50-lab
 ```
 
@@ -262,7 +262,7 @@ ROCm is missing on purpose: the build script downloads its own copy.
 Get this repository here as well. Then set three paths. All later commands use them, so set them again in every new terminal:
 
 ```
-git clone https://github.com/mi50-lab/mi50-lab "$HOME/mi50-lab"
+git clone https://github.com/mi50-lab/flash-next-mi50 "$HOME/mi50-lab"
 export REPO=$HOME/mi50-lab      # this repository
 export WORK=$HOME/mi50-work     # build folder, about 20 GB. Use it for nothing else.
 export MODELS=$HOME/mi50-models # model files, 84.5 GB

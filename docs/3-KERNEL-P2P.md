@@ -121,7 +121,7 @@ Expected: the full commit name in the first line, and a change that only adds a 
 The second one is in our repository. Do not copy it from a web page or a PDF: it contains tabs, and they get lost.
 
 ```
-git clone --depth 1 https://github.com/mi50-lab/mi50-lab.git ../mi50-lab
+git clone --depth 1 https://github.com/mi50-lab/flash-next-mi50.git ../mi50-lab
 cp ../mi50-lab/patches/kernel-0458.patch patches/kernel/0458.patch
 sha256sum patches/kernel/0458.patch
 ```

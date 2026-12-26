@@ -1,4 +1,4 @@
-# mi50-lab: a 177-billion-parameter model writing 114 to 122 tokens per second on two AMD MI50 cards, limited to 150 W each
+# Flash Next on two MI50: a 177-billion-parameter model writing 114 to 122 tokens per second on two AMD MI50 cards, limited to 150 W each
 
 **2× MI50 32 GB · PCIe 3.0 x8 · Intel i7-7700 · 64 GB RAM · model in IQ3_S, 77.8 GiB · 150 W per card**
 
@@ -24,7 +24,7 @@ Our own measurements, 15–23 December 2026. Same machine, model, context size a
 | Reading a 7,570-token prompt | 639.9 | 760.8 | **853.1** |
 | Reading a 26,406-token prompt | 845.9 | **1008.9** | 919.7 |
 
-**We do not know of anyone else who has rebuilt this yet.** Mode `safe`, the one without flashing, has only run on our own cards, which were already flashed. If you try it, please [open an issue](https://github.com/mi50-lab/mi50-lab/issues) and say how it went, also if it failed.
+**We do not know of anyone else who has rebuilt this yet.** Mode `safe`, the one without flashing, has only run on our own cards, which were already flashed. If you try it, please [open an issue](https://github.com/mi50-lab/flash-next-mi50/issues) and say how it went, also if it failed.
 
 - **Short** means four prompts with answers of up to 256 tokens each, **long** the same four prompts with up to 512 tokens each and thinking off.
 - **Our draft word list is made for German and English answers.** In other languages, writing will probably be slower. [Part 1](docs/1-SOFTWARE.md#your-own-word-list) shows how to build your own.

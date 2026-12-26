@@ -402,7 +402,7 @@ The file is 1 MiB, twice as large as the one you flashed. So a direct comparison
 > - **Do not switch the services from step 1 on again.** The guard may switch the machine off when only one card works.
 > - **Do not write again,** to neither card. Do not begin "Way back", it starts with a restart.
 > - Save everything the tool has printed, the output of `./amdvbflash -i` and the files you read back. Copy them to the second computer.
-> - Ask us: https://github.com/mi50-lab/mi50-lab
+> - Ask us: https://github.com/mi50-lab/flash-next-mi50
 >
 > We have never been in this situation, and we have no tested way out of it. If the ROM differs from your backup, that does not tell you how much was written.
 
